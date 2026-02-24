@@ -1,0 +1,7 @@
+{
+  "name": "dashboard-school",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
